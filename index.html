@@ -367,14 +367,34 @@
     </section>
 
     <section id="contact">
-        <h2>Contact Us</h2>
-        <form class="contact-form">
-            <input type="text" placeholder="Name" required>
-            <input type="email" placeholder="Email" required>
-            <textarea placeholder="Message" rows="5" required></textarea>
-            <button type="submit">Send Message</button>
-        </form>
-    </section>
+    <h2>Contact Us</h2>
+
+    <form class="contact-form"
+          action="https://formspree.io/f/xdezarwp"
+          method="POST">
+
+        <input type="text"
+               name="name"
+               placeholder="Name"
+               required>
+
+        <input type="email"
+               name="email"
+               placeholder="Email"
+               required>
+
+        <textarea name="message"
+                  placeholder="Message"
+                  rows="5"
+                  required></textarea>
+
+        <input type="hidden"
+               name="_subject"
+               value="New Website Inquiry - Teske Realty Group">
+
+        <button type="submit">Send Message</button>
+    </form>
+</section>
 
     <footer class="footer">
         <div class="footer-container">
