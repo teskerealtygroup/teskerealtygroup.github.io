@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -148,31 +149,32 @@
             flex-direction: column;
             gap: 15px;
             background: #1a1a1a;
-            padding: 20px;
+            padding: 30px;
             border-radius: 10px;
             box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
         }
 
-        .payment-form input {
-            padding: 15px;
-            border: none;
-            background: #333;
-            color: #fff;
-            font-size: 1em;
-            border-radius: 5px;
+        .payment-form p {
+            font-size: 1.15em;
+            color: #ccc;
+            margin-bottom: 5px;
+            line-height: 1.6;
         }
 
-        .payment-form input:focus {
-            outline: 2px solid #c00;
+        .payment-form h3 {
+            color: #fff;
+            font-size: 1.5em;
+            margin-bottom: 5px;
         }
 
         .payment-form a.button {
             display: block;
-            padding: 15px;
+            padding: 16px;
             background: #c00;
             color: #fff;
             border: none;
             font-size: 1.2em;
+            font-weight: bold;
             text-align: center;
             text-decoration: none;
             border-radius: 5px;
@@ -181,6 +183,13 @@
 
         .payment-form a.button:hover {
             background: #a00;
+        }
+
+        .payment-note {
+            font-size: 0.95em !important;
+            color: #999 !important;
+            margin-top: 5px;
+            margin-bottom: 0 !important;
         }
 
         footer.footer {
@@ -266,7 +275,7 @@
             }
 
             .payment-form {
-                padding: 15px;
+                padding: 20px;
             }
 
             h2 {
@@ -290,9 +299,12 @@
         }
     </style>
 </head>
+
 <body>
+
     <header class="banner">
         <img src="redfox (3).png" alt="Teske Realty Logo" class="logo">
+
         <div class="site-menu">
             <a href="index.html#home">Home</a>
             <a href="index.html#about">About</a>
@@ -302,12 +314,14 @@
             <a href="payrent.html">Pay Rent</a>
             <a href="index.html#contact">Contact</a>
         </div>
+
         <div class="hamburger">
             <span></span>
             <span></span>
             <span></span>
         </div>
     </header>
+
     <nav class="nav-menu">
         <a href="index.html#home">Home</a>
         <a href="index.html#about">About</a>
@@ -318,38 +332,77 @@
         <a href="index.html#contact">Contact</a>
     </nav>
 
+    <!-- PAY RENT SECTION -->
     <section id="payrent">
+
         <h2>Pay Rent</h2>
-        <p>Pay your rent securely and conveniently using Venmo. Please provide your details below and click the Pay Rent button to proceed to our Teske Realty Venmo payment page.</p>
+
+        <p>
+            Paying rent has never been easier. Teske Realty Group
+            uses RentRedi to provide our tenants with a convenient
+            and secure online rent payment experience.
+        </p>
+
         <div class="payment-form">
-            <input type="text" name="name" placeholder="Full Name" required>
-            <input type="email" name="email" placeholder="Email Address" required>
-            <input type="text" name="address" placeholder="Property Address" required>
-            <input type="text" name="unit" placeholder="Unit Number (Optional)">
-            <a href="https://venmo.com/Teskerealtygroup" class="button">Pay Rent</a>
+
+            <h3>Tenant Payment Portal</h3>
+
+            <p>
+                Ready to make a payment? Simply click the button below
+                to access RentRedi and log in to your existing tenant
+                account.
+            </p>
+
+            <a
+                href="https://rentredi.com/"
+                class="button"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Log In & Pay Rent
+            </a>
+
+            <p class="payment-note">
+                You will be redirected to RentRedi to access your
+                account and submit your rent payment.
+            </p>
+
+            <p class="payment-note">
+                Having trouble accessing your account?
+                Contact us at support@teskerealty.com for assistance.
+            </p>
+
         </div>
+
     </section>
+    <!-- END PAY RENT SECTION -->
 
     <footer class="footer">
+
         <div class="footer-container">
+
             <div class="footer-section company-info">
                 <h3>Teske Realty Group</h3>
                 <p>Phoenix | Los Angeles | Madison</p>
                 <p>support@teskerealty.com</p>
                 <p>© 2025 Teske Realty Group LLC. All rights reserved.</p>
             </div>
+
             <div class="footer-section social-links">
                 <h3>Connect With Us</h3>
                 <a href="#">X</a>
                 <a href="#">Instagram</a>
                 <a href="#">Facebook</a>
             </div>
+
             <div class="footer-section legal-links">
                 <h3>Legal</h3>
                 <a href="faq.html">FAQ</a>
                 <a href="termsofuse.html">Terms of Use</a>
             </div>
+
         </div>
+
     </footer>
 
     <script>
@@ -366,7 +419,9 @@
                 e.preventDefault();
                 navMenu.classList.remove('active');
                 hamburger.classList.remove('active');
+
                 const target = document.querySelector(this.getAttribute('href'));
+
                 if (target) {
                     target.scrollIntoView({
                         behavior: 'smooth'
@@ -375,6 +430,8 @@
             });
         });
     </script>
-    <!-- Cache bust v1 -->
+
+    <!-- Cache bust v2 -->
+
 </body>
 </html>
