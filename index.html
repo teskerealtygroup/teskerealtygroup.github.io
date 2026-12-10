@@ -44,6 +44,16 @@
             z-index: 1001;
         }
 
+  .partner-brand {
+    position: absolute;
+    left: 220px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #ccc;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
         .site-menu {
             display: flex;
             gap: 20px;
@@ -273,13 +283,17 @@
         }
 
         @media (max-width: 768px) {
-            .site-menu {
-                display: none;
-            }
+    .partner-text {
+        display: none;
+    }
 
-            .hamburger {
-                display: flex;
-            }
+    .site-menu {
+        display: none;
+    }
+
+    .hamburger {
+        display: flex;
+    }
 
             .banner {
                 height: 70px;
@@ -330,22 +344,28 @@
 </head>
 <body>
     <header class="banner">
-        <img src="redfox (3).png" alt="Teske Realty Logo" class="logo">
-        <div class="site-menu">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="properties.html">Properties</a>
-            <a href="management.html">Management</a>
-            <a href="payrent.html">Pay Rent</a>
-            <a href="requests.html">Repair Request</a>
-            <a href="#contact">Contact</a>
-        </div>
-        <div class="hamburger">
-            <span></span>
-            <span></span>
-            <span></span>
-        </div>
-    </header>
+    <img src="redfox (3).png" alt="Teske Realty Logo" class="logo">
+
+    <div class="partner-text">
+        Partnering with RentRedi Property Management
+    </div>
+
+    <div class="site-menu">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="properties.html">Properties</a>
+        <a href="management.html">Management</a>
+        <a href="payrent.html">Pay Rent</a>
+        <a href="requests.html">Repair Request</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</header>
     <nav class="nav-menu">
         <a href="#home">Home</a>
         <a href="#about">About</a>
