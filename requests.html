@@ -327,25 +327,41 @@
         <a href="index.html#contact">Contact</a>
     </nav>
 
-    <section id="requests">
-        <h2>Repair Request Form</h2>
-        <p>Submit a repair request, and our dedicated team will address your issue promptly. Please provide detailed information to help us resolve your request efficiently.</p>
-        <form class="repair-form">
-            <input type="text" name="name" placeholder="Full Name" required>
-            <input type="email" name="email" placeholder="Email Address" required>
-            <input type="text" name="address" placeholder="Property Address" required>
-            <input type="text" name="unit" placeholder="Unit Number (Optional)">
-            <textarea name="issue" placeholder="Describe the Issue" rows="5" required></textarea>
-            <select name="urgency" required>
-                <option value="" disabled selected>Select Urgency</option>
-                <option value="low">Low</option>
-                <option value="medium">Medium</option>
-                <option value="high">High</option>
-            </select>
-            <input type="file" name="photo" accept="image/*" placeholder="Upload Photo (Optional)">
-            <button type="submit">Submit Request</button>
-        </form>
-    </section>
+    
+<section id="requests">
+    <h2>Repair Request Form</h2>
+    <p>Submit a repair request, and our dedicated team will address your issue promptly. Please provide detailed information to help us resolve your request efficiently.</p>
+
+    <form class="repair-form"
+          action="https://formspree.io/f/xdezarwp"
+          method="POST"
+          enctype="multipart/form-data">
+
+        <input type="text" name="name" placeholder="Full Name" required>
+
+        <input type="email" name="email" placeholder="Email Address" required>
+
+        <input type="text" name="address" placeholder="Property Address" required>
+
+        <input type="text" name="unit" placeholder="Unit Number (Optional)">
+
+        <textarea name="issue" placeholder="Describe the Issue" rows="5" required></textarea>
+
+        <select name="urgency" required>
+            <option value="" disabled selected>Select Urgency</option>
+            <option value="low">Low</option>
+            <option value="medium">Medium</option>
+            <option value="high">High</option>
+        </select>
+
+        <input type="file" name="photo" accept="image/*">
+
+        <input type="hidden" name="_subject" value="New Repair Request - Teske Realty Group">
+
+        <button type="submit">Submit Request</button>
+    </form>
+</section>
+
 
     <footer class="footer">
         <div class="footer-container">
