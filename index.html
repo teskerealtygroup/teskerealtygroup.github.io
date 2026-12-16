@@ -283,9 +283,19 @@
             color: #ccc;
         }
 
-        @media (max-width: 768px) {
+       @media (max-width: 768px) {
     .partner-text {
-        display: none;
+        display: block;
+        position: absolute;
+        left: 63%;
+        top: 50%;
+        transform: translateY(-50%);
+        color: #fff;
+        font-size: 11px;
+        font-weight: bold;
+        line-height: 1.2;
+        max-width: 95px;
+        white-space: normal;
     }
 
     .site-menu {
@@ -296,9 +306,10 @@
         display: flex;
     }
 
-            .banner {
-                height: 70px;
-            }
+    .banner {
+        height: 70px;
+    }
+
 
    .logo {
     position: absolute;
