@@ -1,9 +1,11 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Teske Realty Group - Terms of Use</title>
+    <title>Teske Realty Group - Property Management Policies</title>
+
     <style>
         * {
             margin: 0;
@@ -32,31 +34,31 @@
 
         .logo {
             position: absolute;
-            left: -175;
+            left: -175px;
             top: 0;
             width: 600px;
             height: 180px;
             object-fit: contain;
             max-height: 80px;
-            margin: 0;
+            margin: 0 0 0 -205px;
             padding: 0;
-            margin-left: -205px;
             z-index: 1001;
         }
 
         .site-menu {
             display: flex;
-            gap: 20px;
+            gap: 4px;
             margin-left: auto;
-            padding-right: 20px;
+            padding-right: 15px;
         }
 
         .site-menu a {
             color: #fff;
             text-decoration: none;
-            font-size: 1.1em;
-            padding: 10px 15px;
+            font-size: 0.92em;
+            padding: 8px 7px;
             border-radius: 5px;
+            white-space: nowrap;
             transition: background 0.3s, color 0.3s;
         }
 
@@ -104,8 +106,8 @@
         .nav-menu a {
             color: #fff;
             text-decoration: none;
-            font-size: 1.5em;
-            margin: 20px 0;
+            font-size: 1.3em;
+            margin: 15px 0;
             transition: color 0.3s;
         }
 
@@ -115,58 +117,54 @@
 
         section {
             padding: 60px 20px;
-            min-height: 100vh;
             display: flex;
             flex-direction: column;
-            justify-content: center;
             align-items: center;
             text-align: center;
         }
 
         #terms {
-            background: linear-gradient(175deg, #c00 15%, #1a1a1a 85%), repeating-linear-gradient(45deg, rgba(255,255,255,0.05) 0, rgba(255,255,255,0.05) 2px, transparent 2px, transparent 4px);
+            background: linear-gradient(175deg, #c00 15%, #1a1a1a 85%);
             margin-top: 80px;
         }
 
         h2 {
-            font-size: 3em;
+            font-size: 2.8em;
             margin-bottom: 20px;
             color: #fff;
-            transition: transform 0.3s;
         }
 
-        h2:hover {
-            transform: scale(1.05); /* Cool hover effect */
-        }
-
-        p {
-            font-size: 1.4em;
-            max-width: 800px;
-            color: #ccc;
-            margin: 0 auto 20px;
+        .intro {
+            font-size: 1.2em;
+            max-width: 850px;
+            color: #eee;
+            line-height: 1.7;
+            margin: 0 auto 30px;
         }
 
         .terms-container {
             max-width: 1000px;
+            width: 100%;
             margin: 0 auto;
             text-align: left;
-            background: rgba(26, 26, 26, 0.8); /* Semi-transparent for contrast */
+            background: rgba(26, 26, 26, 0.9);
             padding: 30px;
             border-radius: 10px;
             box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
         }
 
         details {
-            margin: 20px 0;
-            border-bottom: 1px solid #ccc;
+            margin: 15px 0;
+            border-bottom: 1px solid #555;
         }
 
         summary {
-            font-size: 1.6em;
+            font-size: 1.35em;
             color: #fff;
-            padding: 15px;
+            padding: 16px;
             cursor: pointer;
             transition: background 0.3s;
+            font-weight: bold;
         }
 
         summary:hover {
@@ -174,18 +172,44 @@
         }
 
         details p {
-            font-size: 1.2em;
+            font-size: 1.05em;
             color: #ccc;
-            padding: 15px;
+            padding: 10px 16px 20px;
             margin: 0;
+            line-height: 1.7;
+            max-width: none;
+        }
+
+        details ul {
+            color: #ccc;
+            padding: 0 20px 20px 45px;
+            line-height: 1.8;
+            font-size: 1.02em;
+        }
+
+        details li {
+            margin-bottom: 8px;
+        }
+
+        .policy-highlight {
+            color: #ff7777;
+            font-weight: bold;
+        }
+
+        .policy-note {
+            background: rgba(180, 0, 0, 0.15);
+            border-left: 4px solid #c00;
+            padding: 15px 18px;
+            margin: 15px 16px 22px;
+            color: #eee;
+            line-height: 1.6;
         }
 
         .signature {
-            font-size: 1.8em;
+            font-size: 1.3em;
             color: #fff;
-            margin-top: 40px;
+            margin-top: 30px;
             font-weight: bold;
-            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
         }
 
         footer.footer {
@@ -216,7 +240,8 @@
             color: #fff;
         }
 
-        .footer-section p, .footer-section a {
+        .footer-section p,
+        .footer-section a {
             font-size: 1em;
             color: #ccc;
             margin: 5px 0;
@@ -271,23 +296,34 @@
             }
 
             .terms-container {
-                padding: 20px;
+                padding: 15px;
             }
 
             h2 {
-                font-size: 2.5em;
+                font-size: 2em;
             }
 
-            p {
-                font-size: 1.2em;
+            .intro {
+                font-size: 1.05em;
             }
 
             summary {
-                font-size: 1.4em;
+                font-size: 1.15em;
+                padding: 14px 10px;
             }
 
             details p {
-                font-size: 1.1em;
+                font-size: 1em;
+                padding: 10px;
+            }
+
+            details ul {
+                padding-left: 30px;
+                font-size: 0.98em;
+            }
+
+            .policy-note {
+                margin: 10px 5px 18px;
             }
 
             .footer-container {
@@ -303,118 +339,475 @@
         }
     </style>
 </head>
+
 <body>
-    <header class="banner">
+
+<header class="banner">
+    <a href="index.html">
         <img src="redfox (3).png" alt="Teske Realty Logo" class="logo">
-        <div class="site-menu">
-            <a href="index.html#home">Home</a>
-            <a href="index.html#about">About</a>
-            <a href="properties.html">Properties</a>
-            <a href="management.html">Management</a>
-            <a href="payrent.html">Pay Rent</a>
-            <a href="requests.html">Repair Request</a>
-            <a href="index.html#contact">Contact</a>
-        </div>
-        <div class="hamburger">
-            <span></span>
-            <span></span>
-            <span></span>
-        </div>
-    </header>
-    <nav class="nav-menu">
+    </a>
+
+    <div class="site-menu">
         <a href="index.html#home">Home</a>
         <a href="index.html#about">About</a>
         <a href="properties.html">Properties</a>
         <a href="management.html">Management</a>
+        <a href="payrent.html">Pay Rent</a>
         <a href="requests.html">Repair Request</a>
+        <a href="tenants.html">Tenant Portal</a>
+        <a href="owners.html">Owner Portal</a>
         <a href="index.html#contact">Contact</a>
-    </nav>
+    </div>
 
-    <section id="terms">
-        <h2>Terms of Use</h2>
-        <p>Welcome to Teske Realty Group’s Terms of Use. By accessing our website, you agree to these terms, crafted to ensure a seamless and respectful experience. Our commitment to excellence extends to how we engage with you online.</p>
-        <div class="terms-container">
-            <details>
-                <summary>1. Acceptance of Terms</summary>
-                <p>By using teskerealtygroup.github.io, you agree to be bound by these Terms of Use. If you do not agree, please refrain from using the site. These terms apply to all visitors, users, and clients.</p>
-            </details>
-            <details>
-                <summary>2. Website Usage</summary>
-                <p>Our website is for personal, non-commercial use. You may not reproduce, distribute, or modify any content without written permission. Unauthorized use, such as scraping or data mining, is strictly prohibited.</p>
-            </details>
-            <details>
-                <summary>3. Contact Forms and Email Usage</summary>
-                <p>When you submit a contact or repair request form, you consent to Teske Realty Group collecting and using your email address to respond to your inquiry or manage your request. We may also send marketing communications (e.g., new property listings, promotions), but you can opt out at any time via the unsubscribe link in our emails. Your data is stored securely in compliance with applicable privacy laws and is not shared with third parties without your consent.</p>
-            </details>
-            <details>
-                <summary>4. Intellectual Property</summary>
-                <p>All content on this site, including logos, images, text, and designs, is the property of Teske Realty Group LLC or its licensors. Unauthorized use of our intellectual property is prohibited and may result in legal action.</p>
-            </details>
-            <details>
-                <summary>5. Limitation of Liability</summary>
-                <p>Teske Realty Group is not liable for any damages arising from your use of the website, including errors, interruptions, or inaccuracies. We strive to provide accurate information but make no warranties about the site’s content or availability.</p>
-            </details>
-            <details>
-                <summary>6. Real Estate Services</summary>
-                <p>Services such as property management or listings are governed by separate agreements. These Terms of Use apply only to website interactions, not to contractual obligations for our services.</p>
-            </details>
-            <details>
-                <summary>7. Changes to Terms</summary>
-                <p>We may update these Terms of Use at any time. Changes will be posted on this page, and your continued use of the site constitutes acceptance of the updated terms. Please check periodically for updates.</p>
-            </details>
-            <details>
-                <summary>8. Contact Us</summary>
-                <p>If you have questions about these Terms of Use, please reach out to us at <a href="mailto:support@teskerealty.com">support@teskerealty.com</a>. We’re here to assist you with the same dedication we bring to our real estate services.</p>
-            </details>
+    <div class="hamburger" role="button" tabindex="0" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</header>
+
+<nav class="nav-menu">
+    <a href="index.html#home">Home</a>
+    <a href="index.html#about">About</a>
+    <a href="properties.html">Properties</a>
+    <a href="management.html">Management</a>
+    <a href="payrent.html">Pay Rent</a>
+    <a href="requests.html">Repair Request</a>
+    <a href="tenants.html">Tenant Portal</a>
+    <a href="owners.html">Owner Portal</a>
+    <a href="index.html#contact">Contact</a>
+</nav>
+
+<section id="terms">
+
+    <h2>Property Management Policies & Fees</h2>
+
+    <p class="intro">
+        Teske Realty Group provides technology-driven property management
+        services supported by trusted local service professionals. The
+        following policies outline our management fees, owner financial
+        responsibilities, maintenance procedures, tenant screening standards,
+        and service expectations. These policies are intended to provide
+        transparency for property owners and residents.
+    </p>
+
+    <div class="terms-container">
+
+        <details open>
+            <summary>1. Property Listing Fee – $200 One-Time</summary>
+
+            <p>
+                Owners who engage Teske Realty Group for our property listing
+                service are charged a one-time fee of
+                <span class="policy-highlight">$200 per property</span>.
+                This fee covers the preparation and marketing activities
+                associated with advertising a rental property.
+            </p>
+
+            <ul>
+                <li>Professional property photography.</li>
+                <li>Rental advertising across applicable listing platforms.</li>
+                <li>Preparation and distribution of property listings.</li>
+                <li>Coordination of property showings.</li>
+                <li>Applicant credit and background screening coordination.</li>
+                <li>Rental agreement preparation and coordination.</li>
+            </ul>
+
+            <p>
+                The $200 listing fee is separate from the property onboarding
+                fee and ongoing monthly management fee. Payment arrangements
+                and any applicable refund terms are established in the
+                applicable service agreement.
+            </p>
+        </details>
+
+        <details>
+            <summary>2. Property Onboarding Fee – $250 One-Time</summary>
+
+            <p>
+                Each property enrolled in ongoing property management is
+                subject to a one-time
+                <span class="policy-highlight">$250 onboarding fee</span>.
+                This fee covers the initial setup and preparation of the
+                property within our digital management process.
+            </p>
+
+            <ul>
+                <li>Creation and setup of the property management profile.</li>
+                <li>Owner account configuration and portal access.</li>
+                <li>Collection and organization of property information.</li>
+                <li>Coordination of management preferences and maintenance requirements.</li>
+                <li>Preparation for tenant placement and ongoing management.</li>
+            </ul>
+
+            <p>
+                This is a one-time charge per property, not a recurring
+                monthly fee. It is separate from the $200 property listing
+                fee.
+            </p>
+        </details>
+
+        <details>
+            <summary>3. Monthly Property Management Fee – 8% of Rent</summary>
+
+            <p>
+                Ongoing property management is charged at
+                <span class="policy-highlight">8% of the monthly rental amount</span>
+                for each managed property.
+            </p>
+
+            <ul>
+                <li>The management fee is calculated using the property's monthly rental amount.</li>
+                <li>The fee applies monthly while the property is under active management and subject to the management agreement.</li>
+                <li>There is no separate flat monthly management fee.</li>
+                <li>Rent collection and owner payment coordination are handled through the designated digital management process.</li>
+                <li>Owners receive access to the applicable account and property information.</li>
+            </ul>
+
+            <div class="policy-note">
+                <strong>Example:</strong> For a property renting at $2,000 per
+                month, the 8% management fee is $160 per month. The remaining
+                amount, before other authorized expenses or deductions, is
+                $1,840.
+            </div>
+        </details>
+
+        <details>
+            <summary>4. Required Maintenance Reserve – $500 Minimum</summary>
+
+            <p>
+                Property owners are required to provide an initial
+                <span class="policy-highlight">$500 maintenance reserve per property</span>
+                to help cover qualifying maintenance, repair, and diagnostic
+                expenses.
+            </p>
+
+            <ul>
+                <li>The initial maintenance reserve is $500 per managed property.</li>
+                <li>Maintenance expenses may be deducted from available reserve funds when properly authorized.</li>
+                <li>Owners are responsible for ensuring sufficient funds remain available for property maintenance.</li>
+                <li>Owners may be asked to replenish the reserve when funds are used or the available balance falls below the required amount.</li>
+                <li>Owners remain financially responsible for repair costs that exceed available reserve funds.</li>
+            </ul>
+
+            <div class="policy-note">
+                <strong>Important:</strong> The $500 maintenance reserve is
+                separate from the monthly 8% management fee, the $200 listing
+                fee, and the $250 onboarding fee. It is a property maintenance
+                fund, not an additional management charge.
+            </div>
+
+            <p>
+                The handling, accounting, replenishment, and disposition of
+                maintenance reserve funds will be governed by the applicable
+                property management agreement and applicable law.
+            </p>
+        </details>
+
+        <details>
+            <summary>5. Maintenance & Repair Approval – $500 Threshold</summary>
+
+            <p>
+                Teske Realty Group coordinates maintenance and repair requests
+                through our digital management process and network of trusted
+                local vendors.
+            </p>
+
+            <ul>
+                <li>Routine maintenance requests are coordinated through our designated online process.</li>
+                <li>Individual repairs or diagnostic services costing $500 or less may be coordinated within the owner's authorized maintenance arrangements and available funds.</li>
+                <li>Any individual repair or diagnostic service expected to exceed $500 requires owner approval before proceeding with the work.</li>
+                <li>We will contact the owner with the available information and estimated cost when approval is required.</li>
+                <li>Owners are responsible for costs associated with approved repairs and services.</li>
+                <li>Vendor invoices and repair expenses are documented for transparency.</li>
+            </ul>
+
+            <div class="policy-note">
+                <strong>Important distinction:</strong> The $500 maintenance
+                reserve is the initial funding requirement. The $500 approval
+                threshold determines when owner authorization is required
+                for an individual repair or diagnostic service. They are
+                separate policy requirements.
+            </div>
+
+            <p>
+                Emergency conditions, urgent property protection, and
+                circumstances involving health or safety may require
+                immediate action. Emergency response and authorization
+                procedures will be governed by the management agreement
+                and applicable law.
+            </p>
+        </details>
+
+        <details>
+            <summary>6. Property Insurance Requirements</summary>
+
+            <p>
+                Property owners are required to maintain active and appropriate
+                property insurance coverage throughout the management
+                relationship.
+            </p>
+
+            <ul>
+                <li>Owners are responsible for maintaining their insurance policies and keeping coverage active.</li>
+                <li>Owners are responsible for communicating coverage information and relevant policy requirements.</li>
+                <li>When a maintenance issue appears to involve a potential insurance claim, Teske Realty Group will notify the owner.</li>
+                <li>The property owner is responsible for contacting their insurance provider and initiating the claim.</li>
+                <li>Once the claim process and necessary authorizations are addressed, Teske Realty Group can coordinate inspections, vendors, tenants, and repair scheduling.</li>
+            </ul>
+
+            <p>
+                Teske Realty Group does not guarantee insurance coverage,
+                claim approval, or reimbursement. Those decisions are made
+                by the applicable insurance provider.
+            </p>
+        </details>
+
+        <details>
+            <summary>7. Tenant Screening & Placement Requirements</summary>
+
+            <p>
+                We emphasize responsible tenant placement and evaluate
+                applicants using financial qualifications, rental history,
+                and applicable background screening.
+            </p>
+
+            <ul>
+                <li>Rental listings are distributed through applicable digital marketing and listing channels.</li>
+                <li>Our stated minimum qualifying credit score is 700.</li>
+                <li>Applicant background checks are conducted as permitted by applicable law.</li>
+                <li>Rental history and previous landlord references may be verified.</li>
+                <li>Income and financial qualifications are reviewed to assess the applicant's ability to meet rental obligations.</li>
+                <li>Approved applicants proceed through lease preparation, execution, and tenant onboarding.</li>
+            </ul>
+
+            <p>
+                Screening criteria are subject to applicable federal, state,
+                and local fair housing, consumer reporting, and tenant
+                screening requirements. Additional lawful qualification
+                criteria may apply. Meeting a stated credit score does not
+                automatically guarantee approval.
+            </p>
+        </details>
+
+        <details>
+            <summary>8. Rent Collection & Late Payments</summary>
+
+            <p>
+                Rent collection is coordinated through the designated digital
+                payment platform. Tenants are responsible for submitting
+                rental payments according to the due dates and payment
+                instructions in their signed lease.
+            </p>
+
+            <ul>
+                <li>Tenants may access their individual RentRedi accounts through our Tenant Portal.</li>
+                <li>Rent payments must comply with the payment schedule in the lease.</li>
+                <li>Late fees may be enforced when rent is not received by the 5th of the month, as provided in the lease and permitted by applicable law.</li>
+                <li>Owners receive applicable rent and account information through the management process.</li>
+                <li>Questions regarding payment posting or account access should be directed to management.</li>
+            </ul>
+
+            <p>
+                Any late fee, grace period, or other payment-related charge
+                must be consistent with the tenant's lease and applicable
+                law. This policy does not create a late fee that is absent
+                from the lease.
+            </p>
+        </details>
+
+        <details>
+            <summary>9. Local Vendors & Digital Property Management</summary>
+
+            <p>
+                Teske Realty Group operates using a technology-driven,
+                digital-first property management model. Our centralized
+                management process is supported by qualified local vendors
+                and service professionals in the markets we serve.
+            </p>
+
+            <ul>
+                <li>Maintenance requests are coordinated through our digital management process.</li>
+                <li>Local vendors may be engaged for inspections, maintenance, and repairs.</li>
+                <li>Vendor scheduling and access are coordinated with tenants and property owners as appropriate.</li>
+                <li>Service availability depends on the location, vendor availability, and nature of the request.</li>
+            </ul>
+
+            <p>
+                Our digital management model allows us to coordinate
+                property operations remotely while working with local
+                professionals for on-site services.
+            </p>
+        </details>
+
+        <details>
+            <summary>10. Tenant Responsibilities & Property Access</summary>
+
+            <p>
+                Tenants are responsible for complying with their signed
+                lease, maintaining the property in accordance with its
+                terms, and promptly reporting maintenance concerns.
+            </p>
+
+            <ul>
+                <li>Tenants must submit maintenance requests through the designated process.</li>
+                <li>Tenants should provide accurate descriptions and relevant information about reported issues.</li>
+                <li>Tenants must cooperate with reasonable repair scheduling and property access arrangements.</li>
+                <li>Property access, inspections, and maintenance visits will be handled in accordance with the lease and applicable notice requirements.</li>
+                <li>Tenants may be responsible for damage or expenses when permitted by the lease and applicable law.</li>
+            </ul>
+        </details>
+
+        <details>
+            <summary>11. Separate Management Agreements & Controlling Terms</summary>
+
+            <p>
+                These policies summarize the general fees and operating
+                procedures of Teske Realty Group. Each managed property
+                must be governed by an executed property management
+                agreement.
+            </p>
+
+            <p>
+                The signed management agreement will establish the specific
+                services, payment arrangements, owner authorizations,
+                maintenance reserve requirements, repair procedures,
+                termination provisions, and other contractual obligations.
+            </p>
+
+            <p>
+                If a provision on this website conflicts with an executed
+                management agreement or applicable law, the controlling
+                agreement and applicable law will govern.
+            </p>
+        </details>
+
+        <details>
+            <summary>12. Website Terms & Acceptable Use</summary>
+
+            <p>
+                This website is provided to share information about
+                Teske Realty Group, our services, properties, and
+                management resources.
+            </p>
+
+            <p>
+                Visitors may not reproduce, distribute, modify, or misuse
+                website content, logos, images, or other intellectual
+                property without appropriate written permission.
+                Unauthorized scraping, data collection, or interference
+                with website operations is prohibited.
+            </p>
+
+            <p>
+                Website information is provided for general informational
+                purposes and does not replace an executed lease, property
+                management agreement, or other applicable contract.
+            </p>
+        </details>
+
+        <details>
+            <summary>13. Changes to Policies</summary>
+
+            <p>
+                Teske Realty Group may revise these published policies
+                periodically to reflect changes in services, operating
+                procedures, or applicable requirements.
+            </p>
+
+            <p>
+                Updated policies will be posted on this page. Changes to
+                existing contractual obligations will be handled in
+                accordance with the applicable signed agreement and law.
+            </p>
+        </details>
+
+        <details>
+            <summary>14. Contact Teske Realty Group</summary>
+
+            <p>
+                For questions regarding management fees, maintenance
+                reserves, repair approvals, tenant services, or these
+                policies, please contact our team.
+            </p>
+
+            <p>
+                Email:
+                <a href="mailto:Teskerealtygroup@gmail.com"
+                   style="color:#ff7777;">
+                    Teskerealtygroup@gmail.com
+                </a>
+            </p>
+
+            <p>
+                Phone:
+                <a href="tel:+18334589973"
+                   style="color:#ff7777;">
+                    (833) 458-9973
+                </a>
+            </p>
+        </details>
+
+    </div>
+
+    <p class="signature">Teske Realty Group</p>
+
+</section>
+
+<footer class="footer">
+    <div class="footer-container">
+
+        <div class="footer-section company-info">
+            <h3>Teske Realty Group</h3>
+            <p>Phoenix | Los Angeles | Madison</p>
+            <p>Teskerealtygroup@gmail.com</p>
+            <p>Office: (833) 458-9973</p>
+            <p>© 2026 Teske Realty Group LLC. All rights reserved.</p>
         </div>
-    </section>
 
-    <footer class="footer">
-        <div class="footer-container">
-            <div class="footer-section company-info">
-                <h3>Teske Realty Group</h3>
-                <p>Phoenix | Los Angeles | Madison</p>
-                <p>Teskerealtygroup@gmail.com</p>
-                <p>Office: (833) 458-9973</p>
-                <p>© 2026 Teske Realty Group LLC. All rights reserved.</p>
-            </div>
-            <div class="footer-section social-links">
-                <h3>Connect With Us</h3>
-                <a href="#">X</a>
-                <a href="#">Instagram</a>
-                <a href="#">Facebook</a>
-            </div>
-            <div class="footer-section legal-links">
-                <h3>Legal</h3>
-                <a href="termsofuse.html">Terms of Use</a>
-                <a href="faq.html">FAQ</a>
-            </div>
+        <div class="footer-section social-links">
+            <h3>Connect With Us</h3>
+            <a href="#">X</a>
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
         </div>
-    </footer>
 
-    <script>
-        const hamburger = document.querySelector('.hamburger');
-        const navMenu = document.querySelector('.nav-menu');
+        <div class="footer-section legal-links">
+            <h3>Legal</h3>
+            <a href="termsofuse.html">Policies & Terms</a>
+            <a href="faq.html">FAQ</a>
+        </div>
 
-        hamburger.addEventListener('click', () => {
-            navMenu.classList.toggle('active');
-            hamburger.classList.toggle('active');
+    </div>
+</footer>
+
+<script>
+    const hamburger = document.querySelector('.hamburger');
+    const navMenu = document.querySelector('.nav-menu');
+
+    function toggleMenu() {
+        navMenu.classList.toggle('active');
+        hamburger.classList.toggle('active');
+    }
+
+    hamburger.addEventListener('click', toggleMenu);
+
+    hamburger.addEventListener('keydown', function(e) {
+        if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            toggleMenu();
+        }
+    });
+
+    navMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+            navMenu.classList.remove('active');
+            hamburger.classList.remove('active');
         });
+    });
+</script>
 
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function(e) {
-                e.preventDefault();
-                navMenu.classList.remove('active');
-                hamburger.classList.remove('active');
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth'
-                    });
-                }
-            });
-        });
-    </script>
-    <!-- Cache bust v1 -->
+<!-- Cache bust v2 -->
+
 </body>
 </html>
