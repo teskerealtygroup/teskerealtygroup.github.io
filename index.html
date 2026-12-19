@@ -151,10 +151,54 @@
         }
 
         #home h1 {
-            font-size: 4em;
-            color: #fff;
-            text-shadow: 2px 2px 4px #000;
-        }
+    font-size: 4em;
+    font-weight: 900;
+    text-align: center;
+    text-shadow: 2px 3px 5px #000;
+}
+
+.title-red,
+.title-silver {
+    display: inline-block;
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: titleShine 5s linear infinite;
+}
+
+.title-red {
+    background-image: linear-gradient(
+        110deg,
+        #a80000 0%,
+        #ed2929 25%,
+        #ff7777 45%,
+        #c90000 60%,
+        #ff3333 80%,
+        #a80000 100%
+    );
+}
+
+.title-silver {
+    background-image: linear-gradient(
+        110deg,
+        #777 0%,
+        #c5c5c5 25%,
+        #fff 45%,
+        #aaa 60%,
+        #eee 80%,
+        #777 100%
+    );
+}
+
+@keyframes titleShine {
+    from {
+        background-position: 100% center;
+    }
+    to {
+        background-position: -100% center;
+    }
+}
 
         #home p {
             font-size: 1.5em;
@@ -420,7 +464,10 @@
     </nav>
  
 <section id="home">
-    <h1>Teske Realty Group</h1>
+    <h1>
+    <span class="title-red">Teske</span>
+    <span class="title-silver">Realty Group</span>
+    </h1>
     <p class="home-description">
         We simplify property ownership through technology-driven management solutions.
         From tenant placement and rent collection to maintenance coordination and
