@@ -1,157 +1,510 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
-<head><script nonce="lfxPxohsOwbkSNy95VIT1g" src="https://chatgpt.com/__DLD__c22d1d61bad2a0558661bef2060c70afbb3b4522368cf8040892211d1191cc3a/resources/setup.js"></script><script nonce="iv6Q9x8S1TXIHXB2q9ySrg" src="https://chatgpt.com/__DLD__c22d1d61bad2a0558661bef2060c70afbb3b4522368cf8040892211d1191cc3a/resources/frontend.min.js" server="https://localhost:59932" id="__dld-frontend__" async defer></script>
+<head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Owner Portal | Teske Realty Group</title>
-<meta name="description" content="Property owner dashboard for maintenance coordination, repair approvals, property documents, and owner support.">
+<meta name="description" content="Secure owner access to Teske Realty Group's digital property management services.">
+
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
 body{background:#1a1a1a;color:#fff;min-height:100vh}
 .banner{position:fixed;top:0;left:0;width:100%;height:80px;background:#000;display:flex;align-items:center;z-index:1000;box-shadow:0 2px 5px rgba(0,0,0,.5)}
-.logo {
-    position: absolute;
-    left: 0;
-    top: 0;
-    width: 270px;
-    height: 80px;
-    object-fit: contain;
-    max-height: 80px;
-    margin: 0;
-    padding: 0;
-    z-index: 1001;
-}
-.partner-text {
-    position: absolute;
-    left: 300px;
-    top: 50%;
-    transform: translateY(-50%);
-    color: #fff;
-    font-size: 16px;
-    font-weight: bold;
-    white-space: nowrap;
-}
-.partner-text a{color:inherit;text-decoration:none}.partner-text a:hover{text-decoration:underline}
+.logo{position:absolute;left:0;top:0;width:270px;height:80px;object-fit:contain;max-height:80px;z-index:1001}
+.partner-text{position:absolute;left:300px;top:50%;transform:translateY(-50%);color:#fff;font-size:16px;font-weight:bold;white-space:nowrap}
+.partner-text a{color:inherit;text-decoration:none}
+.partner-text a:hover{text-decoration:underline}
 .site-menu{display:flex;gap:10px;margin-left:auto;padding-right:18px}
-.site-menu a{color:#fff;text-decoration:none;font-size:.96em;padding:10px 9px;border-radius:5px;transition:background .3s,color .3s}
+.site-menu a{color:#fff;text-decoration:none;font-size:.96em;padding:10px 9px;border-radius:5px}
 .site-menu a:hover,.site-menu a.active{background:#333;color:#fff}
 .hamburger{display:none;flex-direction:column;cursor:pointer;z-index:1001;margin-left:auto;padding-right:15px}
 .hamburger span{width:30px;height:3px;background:#fff;margin:3px 0}
 .nav-menu{position:fixed;top:0;right:-100%;width:260px;height:100%;background:#c00;display:flex;flex-direction:column;justify-content:center;align-items:center;transition:right .3s;z-index:999}
-.nav-menu.active{right:0}.nav-menu a{color:#fff;text-decoration:none;font-size:1.25em;margin:15px 0}.nav-menu a:hover{color:#ccc}
+.nav-menu.active{right:0}
+.nav-menu a{color:#fff;text-decoration:none;font-size:1.25em;margin:15px 0}
+.nav-menu a:hover{color:#ccc}
+
 main{padding-top:80px;background:linear-gradient(155deg,#c00 0%,#650000 28%,#1a1a1a 72%);min-height:calc(100vh - 260px)}
-.portal-hero{text-align:center;padding:70px 20px 45px}
+.portal-hero{text-align:center;padding:65px 20px 35px}
 .eyebrow{color:#ffd6d6;text-transform:uppercase;letter-spacing:2px;font-size:.85em;font-weight:bold;margin-bottom:14px}
 .portal-hero h1{font-size:3em;color:#fff;text-shadow:2px 2px 4px #000;margin-bottom:14px}
-.portal-hero p{font-size:1.15em;color:#eee;max-width:760px;line-height:1.6;margin:0 auto 24px}
-.login-notice{display:inline-block;background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.25);border-radius:8px;padding:14px 20px;color:#fff}
-.portal-content{max-width:1180px;margin:0 auto;padding:20px 24px 75px}
-.section-heading{text-align:center;margin:10px 0 28px}.section-heading h2{font-size:2em;color:#fff;margin-bottom:10px}.section-heading p{color:#ddd;line-height:1.5}
+.portal-hero p{font-size:1.15em;color:#eee;max-width:760px;line-height:1.6;margin:0 auto}
+
+.auth-section{max-width:520px;margin:0 auto 55px;padding:0 20px}
+.auth-card{background:#171717;border:1px solid rgba(255,255,255,.2);border-top:4px solid #c00;border-radius:10px;padding:30px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.auth-card h2{text-align:center;font-size:1.7em;margin-bottom:10px}
+.auth-description{text-align:center;color:#ccc;line-height:1.5;margin-bottom:24px}
+.auth-tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:24px}
+.auth-tabs button{padding:12px;border:1px solid #555;border-radius:5px;background:#292929;color:#fff;font-weight:bold;cursor:pointer}
+.auth-tabs button.active{background:#c00;border-color:#c00}
+.auth-form label{display:block;font-size:.92em;font-weight:bold;margin:15px 0 7px}
+.auth-form input{width:100%;padding:13px;border:1px solid #555;border-radius:5px;background:#252525;color:#fff;font-size:1em}
+.auth-form input:focus{outline:2px solid #c00;border-color:#c00}
+.auth-submit{width:100%;padding:14px;margin-top:22px;background:#c00;color:#fff;border:0;border-radius:5px;font-size:1em;font-weight:bold;cursor:pointer}
+.auth-submit:hover{background:#a00}
+.auth-submit:disabled{opacity:.6;cursor:not-allowed}
+.auth-links{text-align:center;margin-top:18px}
+.auth-links button{background:none;border:0;color:#ffb3b3;text-decoration:underline;cursor:pointer;font-size:.92em;margin:5px}
+.auth-message{display:none;margin-top:18px;padding:13px;border-radius:5px;line-height:1.5;font-size:.92em;overflow-wrap:anywhere}
+.auth-message.success{display:block;background:#12351f;border:1px solid #287c45;color:#d5ffe0}
+.auth-message.error{display:block;background:#451515;border:1px solid #a33;color:#ffdada}
+.authenticated-panel{display:none;text-align:center}
+.authenticated-panel h2{margin-bottom:12px}
+.authenticated-panel p{color:#ddd;line-height:1.6;margin-bottom:12px}
+.account-email{color:#ffb3b3;font-weight:bold;overflow-wrap:anywhere}
+.pending-notice{background:#292020;border:1px solid #7d3434;border-radius:7px;padding:14px;margin:20px 0;color:#eee;line-height:1.5}
+.signout-button{padding:11px 24px;background:#333;border:1px solid #777;color:#fff;border-radius:5px;font-weight:bold;cursor:pointer}
+.signout-button:hover{background:#555}
+
+.portal-content{max-width:1180px;margin:0 auto;padding:10px 24px 75px}
+.section-heading{text-align:center;margin:10px 0 28px}
+.section-heading h2{font-size:2em;color:#fff;margin-bottom:10px}
+.section-heading p{color:#ddd;line-height:1.5}
 .portal-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .portal-card{background:rgba(20,20,20,.92);border:1px solid rgba(255,255,255,.13);border-top:4px solid #c00;border-radius:10px;padding:25px;box-shadow:0 8px 22px rgba(0,0,0,.25);display:flex;flex-direction:column;min-height:220px}
 .card-icon{width:42px;height:42px;border-radius:9px;background:#3a0808;color:#ffb3b3;display:flex;align-items:center;justify-content:center;font-size:1.3em;margin-bottom:17px}
-.portal-card h3{font-size:1.2em;margin-bottom:11px;color:#fff}.portal-card p{color:#ccc;line-height:1.55;font-size:.98em;flex:1}
-.card-link{display:inline-block;color:#ffb3b3;text-decoration:none;font-weight:bold;margin-top:18px}.card-link:hover{color:#fff;text-decoration:underline}
-.balance-panel{margin:28px 0 42px;background:linear-gradient(110deg,#250000,#3b0808);border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:25px 30px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.balance-panel h3{font-size:1.2em;margin-bottom:8px}.balance-panel p{color:#ddd;line-height:1.5}.balance-amount{text-align:right;white-space:nowrap}
-.balance-amount strong{display:block;font-size:2.2em;color:#fff}.balance-amount span{font-size:.85em;color:#ddd}
+.portal-card h3{font-size:1.2em;margin-bottom:11px;color:#fff}
+.portal-card p{color:#ccc;line-height:1.55;font-size:.98em;flex:1}
+.card-link{display:inline-block;color:#ffb3b3;text-decoration:none;font-weight:bold;margin-top:18px}
+.card-link:hover{color:#fff;text-decoration:underline}
 .portal-footnote{text-align:center;color:#bbb;font-size:.9em;line-height:1.5;margin:32px auto 0;max-width:800px}
+
 footer.footer{background:linear-gradient(to bottom,#c00,#a00);padding:40px 20px;color:#fff;border-top:1px solid #fff}
 .footer-container{display:flex;justify-content:space-between;max-width:1400px;margin:0 auto;flex-wrap:wrap;gap:20px}
-.footer-section{flex:1;min-width:200px;text-align:left}.footer-section h3{font-size:1.2em;margin-bottom:15px;color:#fff}
-.footer-section p,.footer-section a{font-size:1em;color:#ccc;margin:5px 0;text-decoration:none}.footer-section a:hover{color:#fff}
-.footer-section.social-links a{display:block;color:#fff}.footer-section.legal-links a{color:#fff}.footer-section.legal-links a:hover{color:#ccc}
-@media(max-width:1100px){.site-menu{gap:2px}.site-menu a{font-size:.82em;padding:8px 5px}.partner-text{left:180px;font-size:13px}}
+.footer-section{flex:1;min-width:200px;text-align:left}
+.footer-section h3{font-size:1.2em;margin-bottom:15px;color:#fff}
+.footer-section p,.footer-section a{font-size:1em;color:#ccc;margin:5px 0;text-decoration:none}
+.footer-section a:hover{color:#fff}
+.footer-section.social-links a{display:block;color:#fff}
+.footer-section.legal-links a{color:#fff}
+.footer-section.legal-links a:hover{color:#ccc}
+
+@media(max-width:1100px){
+.site-menu{gap:2px}
+.site-menu a{font-size:.82em;padding:8px 5px}
+.partner-text{left:180px;font-size:13px}
+}
 @media(max-width:768px){
 .partner-text{left:63%;top:50%;font-size:11px;line-height:1.2;max-width:95px;white-space:normal}
-.site-menu{display:none}.hamburger{display:flex}.banner{height:70px}
-.logo {
-    position: absolute;
-    left: 10px;
-    transform: none;
-    top: 0;
-    width: 150px;
-    height: 70px;
-    object-fit: contain;
-    max-height: 70px;
-    margin: 0;
-    z-index: 1002;
-    visibility: visible;
-}
-main{padding-top:70px}.portal-hero{padding:55px 18px 35px}.portal-hero h1{font-size:2.35em}.portal-hero p{font-size:1.02em}
-.portal-content{padding:15px 16px 55px}.portal-grid{grid-template-columns:1fr}.portal-card{min-height:190px}
-.balance-panel{flex-direction:column;align-items:flex-start}.balance-amount{text-align:left}
-.footer-container{flex-direction:column;align-items:center;text-align:center;gap:30px}.footer-section{text-align:center}
+.site-menu{display:none}
+.hamburger{display:flex}
+.banner{height:70px}
+.logo{left:10px;width:150px;height:70px;max-height:70px}
+main{padding-top:70px}
+.portal-hero{padding:50px 18px 30px}
+.portal-hero h1{font-size:2.35em}
+.portal-hero p{font-size:1.02em}
+.portal-grid{grid-template-columns:1fr}
+.portal-card{min-height:190px}
+.portal-content{padding:10px 16px 55px}
+.auth-card{padding:23px 19px}
+.footer-container{flex-direction:column;align-items:center;text-align:center;gap:30px}
+.footer-section{text-align:center}
 }
 </style>
 </head>
+
 <body>
 
 <header class="banner">
-<a href="index.html" aria-label="Teske Realty Group home"><img src="redfox (6).png" alt="Teske Realty Logo" class="logo"></a>
+<a href="index.html" aria-label="Teske Realty Group home">
+<img src="redfox (6).png" alt="Teske Realty Logo" class="logo">
+</a>
 <div class="partner-text">Contact Support <a href="tel:+18334589973">(833) 458-9973</a></div>
 <div class="site-menu">
-    <a href="index.html#home">Home</a>
-    <a href="index.html#about">About</a>
-    <a href="management.html">Pricing</a>
-    <a href="payrent.html">Pay Rent</a>
-    <a href="requests.html">Repair Request</a>
-    <a href="tenants.html">Tenant Portal</a>
-    <a href="owners.html">Owner Portal</a>
-    <a href="index.html#contact">Contact</a>
+<a href="index.html#home">Home</a>
+<a href="index.html#about">About</a>
+<a href="management.html">Pricing</a>
+<a href="payrent.html">Pay Rent</a>
+<a href="requests.html">Repair Request</a>
+<a href="tenants.html">Tenant Portal</a>
+<a href="owners.html" class="active">Owner Portal</a>
+<a href="index.html#contact">Contact</a>
 </div>
 <div class="hamburger" aria-label="Open navigation menu" role="button" tabindex="0">
-    <span></span>
-    <span></span>
-    <span></span>
+<span></span><span></span><span></span>
 </div>
 </header>
 
 <nav class="nav-menu">
-    <a href="index.html#home">Home</a>
-    <a href="index.html#about">About</a>
-    <a href="properties.html">Properties</a>
-    <a href="management.html">Management</a>
-    <a href="payrent.html">Pay Rent</a>
-    <a href="requests.html">Repair Request</a>
-    <a href="tenants.html">Tenant Portal</a>
-    <a href="owners.html" class="active">Owner Portal</a>
-    <a href="index.html#contact">Contact</a>
+<a href="index.html#home">Home</a>
+<a href="index.html#about">About</a>
+<a href="properties.html">Properties</a>
+<a href="management.html">Pricing</a>
+<a href="payrent.html">Pay Rent</a>
+<a href="requests.html">Repair Request</a>
+<a href="tenants.html">Tenant Portal</a>
+<a href="owners.html" class="active">Owner Portal</a>
+<a href="index.html#contact">Contact</a>
 </nav>
 
 <main>
 
-<section class="portal-hero"><div class="eyebrow">Teske Realty Group · Property Owner Services</div>
+<section class="portal-hero">
+<div class="eyebrow">Teske Realty Group · Digital Property Management</div>
 <h1>Owner Portal</h1>
-<p>A clearer view of your rental property. Access management resources, follow maintenance coordination, and stay connected with the team overseeing your investment.</p>
-<div class="login-notice"><strong>Owner sign-in coming soon.</strong> Secure account access is being prepared.</div></section>
-<div class="portal-content"><div class="section-heading"><h2>Property Management Dashboard</h2><p>Tools and information designed to help you stay informed and in control.</p></div>
-<div class="balance-panel"><div><h3>Maintenance Reserve</h3><p>Track the owner-funded maintenance amount set aside for routine diagnostics and repairs. Your available balance will be displayed here once owner portal accounts are activated.</p></div>
-<div class="balance-amount"><strong>$1000.00</strong><span>Illustrative starting reserve</span></div></div>
-<div class="portal-grid">
-<article class="portal-card"><div class="card-icon">⚒</div><h3>Maintenance Requests</h3><p>Review reported maintenance issues and follow coordination with tenants and local service providers.</p><a class="card-link" href="requests.html">View Repair Request page →</a></article>
-<article class="portal-card"><div class="card-icon">$</div><h3>Maintenance Balance</h3><p>View your maintenance reserve, track repair-related deductions, and see the remaining available balance.</p><span class="card-link">Balance tracking coming soon</span></article>
-<article class="portal-card"><div class="card-icon">✓</div><h3>Repair Approvals</h3><p>For out-of-pocket diagnostics or repairs exceeding the $500 approval threshold, our team will contact you for authorization before proceeding.</p><span class="card-link">Approval tools coming soon</span></article>
-<article class="portal-card"><div class="card-icon">▤</div><h3>Property Documents</h3><p>Keep management agreements, lease documents, invoices, and other important property records together.</p><span class="card-link">Document center coming soon</span></article>
-<article class="portal-card"><div class="card-icon">⌂</div><h3>Property Overview</h3><p>Access key property details, occupancy information, and management updates for your rental investment.</p><span class="card-link">Property dashboard coming soon</span></article>
-<article class="portal-card"><div class="card-icon">☎</div><h3>Owner Support</h3><p>Contact our management team with questions about your property, maintenance, tenants, or account.</p><a class="card-link" href="index.html#contact">Contact our team →</a></article>
-</div><p class="portal-footnote">Teske Realty Group coordinates property services nationwide through a digital management model and trusted local vendors. Maintenance reserve figures, requests, approvals, and documents will become account-specific after secure owner login is implemented.</p></div>
+<p>Access your owner account, stay connected with property activity, and manage important rental information through one centralized digital experience.</p>
+</section>
 
+<!-- OWNER AUTHENTICATION -->
+<section class="auth-section">
+<div class="auth-card">
+
+<div id="authForms">
+<h2 id="authHeading">Owner Account</h2>
+<p class="auth-description" id="authDescription">Sign in to your account or create an owner account to get started.</p>
+
+<div class="auth-tabs" id="authTabs">
+<button type="button" id="loginTab" class="active">Log In</button>
+<button type="button" id="signupTab">Create Account</button>
+</div>
+
+<form class="auth-form" id="authForm">
+<label for="ownerEmail">Email Address</label>
+<input type="email" id="ownerEmail" autocomplete="email" placeholder="you@example.com" required>
+
+<label for="ownerPassword">Password</label>
+<input type="password" id="ownerPassword" autocomplete="current-password" placeholder="Enter your password" minlength="6" required>
+
+<div id="confirmPasswordGroup" style="display:none">
+<label for="confirmPassword">Confirm Password</label>
+<input type="password" id="confirmPassword" autocomplete="new-password" placeholder="Re-enter your password" minlength="6">
+</div>
+
+<button type="submit" class="auth-submit" id="authSubmit">Log In</button>
+</form>
+
+<div class="auth-links" id="authLinks">
+<button type="button" id="forgotPassword">Forgot password?</button>
+</div>
+</div>
+
+<div class="authenticated-panel" id="authenticatedPanel">
+<h2>You're Signed In</h2>
+<p>Signed in as:</p>
+<p class="account-email" id="signedInEmail"></p>
+<div class="pending-notice">
+<strong>Account access pending approval.</strong><br>
+Your account has been created, but property information and owner-specific documents will remain unavailable until Teske Realty Group verifies and authorizes your account.
+</div>
+<p>You can sign out securely below.</p>
+<button type="button" class="signout-button" id="signOutButton">Sign Out</button>
+</div>
+
+<div id="authMessage" class="auth-message" role="status" aria-live="polite"></div>
+
+</div>
+</section>
+
+<div class="portal-content">
+<div class="section-heading">
+<h2>Owner Services</h2>
+<p>Digital tools and information designed to help you stay informed and in control.</p>
+</div>
+
+<div class="portal-grid">
+
+<article class="portal-card">
+<div class="card-icon">⚒</div>
+<h3>Maintenance Coordination</h3>
+<p>Submit and follow maintenance requests, review updates, and stay informed about coordination with independent local service providers.</p>
+<a class="card-link" href="requests.html">View Repair Request page →</a>
+</article>
+
+<article class="portal-card">
+<div class="card-icon">✓</div>
+<h3>Repair Approvals</h3>
+<p>Review repair details and provide authorization when owner approval is required before work proceeds.</p>
+<span class="card-link">Approval tools coming soon</span>
+</article>
+
+<article class="portal-card">
+<div class="card-icon">▤</div>
+<h3>Property Documents</h3>
+<p>Access management agreements, invoices, property records, and other important documents in one convenient location.</p>
+<span class="card-link">Document center coming soon</span>
+</article>
+
+<article class="portal-card">
+<div class="card-icon">⌂</div>
+<h3>Property Overview</h3>
+<p>View key property details, occupancy information, and relevant management updates for your rental investment.</p>
+<span class="card-link">Property dashboard coming soon</span>
+</article>
+
+<article class="portal-card">
+<div class="card-icon">▣</div>
+<h3>Owner Records</h3>
+<p>Keep track of property-related communications, service activity, and important account information.</p>
+<span class="card-link">Owner records coming soon</span>
+</article>
+
+<article class="portal-card">
+<div class="card-icon">☎</div>
+<h3>Owner Support</h3>
+<p>Contact our team with questions about your property, maintenance coordination, or owner account.</p>
+<a class="card-link" href="index.html#contact">Contact our team →</a>
+</article>
+
+</div>
+
+<p class="portal-footnote">
+Teske Realty Group provides technology-driven rental administration and maintenance coordination. Owner-specific information and documents will be made available after account verification and authorization.
+</p>
+</div>
 </main>
 
-<footer class="footer"><div class="footer-container">
-<div class="footer-section company-info"><h3>Teske Realty Group</h3><p>Phoenix | Los Angeles | Madison</p>
-<p>Teskerealtygroup@gmail.com</p><p>Office: (833) 458-9973</p><p>© 2026 Teske Realty Group LLC. All rights reserved.</p></div>
-<div class="footer-section social-links"><h3>Connect With Us</h3><a href="#">X</a><a href="#">Instagram</a><a href="#">Facebook</a></div>
-<div class="footer-section legal-links"><h3>Legal</h3><a href="faq.html">FAQ</a><a href="termsofuse.html">Terms of Use</a></div>
-</div></footer>
+<footer class="footer">
+<div class="footer-container">
+<div class="footer-section company-info">
+<h3>Teske Realty Group</h3>
+<p>Phoenix | Los Angeles | Madison</p>
+<p>Teskerealtygroup@gmail.com</p>
+<p>Office: (833) 458-9973</p>
+<p>© 2026 Teske Realty Group LLC. All rights reserved.</p>
+</div>
+<div class="footer-section social-links">
+<h3>Connect With Us</h3>
+<a href="#">X</a>
+<a href="#">Instagram</a>
+<a href="#">Facebook</a>
+</div>
+<div class="footer-section legal-links">
+<h3>Legal</h3>
+<a href="faq.html">FAQ</a>
+<a href="termsofuse.html">Terms of Use</a>
+</div>
+</div>
+</footer>
+
+<!-- Supabase JavaScript library -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
 <script>
-const hamburger=document.querySelector('.hamburger'),navMenu=document.querySelector('.nav-menu');
-function toggleMenu(){navMenu.classList.toggle('active');hamburger.classList.toggle('active');}
-hamburger.addEventListener('click',toggleMenu);
-hamburger.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggleMenu();}});
-navMenu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navMenu.classList.remove('active');hamburger.classList.remove('active');}));
+const hamburger = document.querySelector('.hamburger');
+const navMenu = document.querySelector('.nav-menu');
+
+function toggleMenu(){
+    navMenu.classList.toggle('active');
+    hamburger.classList.toggle('active');
+}
+
+hamburger.addEventListener('click', toggleMenu);
+hamburger.addEventListener('keydown', e => {
+    if(e.key === 'Enter' || e.key === ' '){
+        e.preventDefault();
+        toggleMenu();
+    }
+});
+
+navMenu.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => {
+        navMenu.classList.remove('active');
+        hamburger.classList.remove('active');
+    });
+});
+
+// Supabase project configuration
+const SUPABASE_URL = 'https://wtqtcyggudtliullktqk.supabase.co';
+const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_Aj1aOHIykt7feZxAGgQWhA_HOF3ScR3';
+
+const supabaseClient = window.supabase.createClient(
+    SUPABASE_URL,
+    SUPABASE_PUBLISHABLE_KEY
+);
+
+const authForm = document.getElementById('authForm');
+const authHeading = document.getElementById('authHeading');
+const authDescription = document.getElementById('authDescription');
+const authSubmit = document.getElementById('authSubmit');
+const authMessage = document.getElementById('authMessage');
+const authForms = document.getElementById('authForms');
+const authenticatedPanel = document.getElementById('authenticatedPanel');
+const authTabs = document.getElementById('authTabs');
+const authLinks = document.getElementById('authLinks');
+const confirmPasswordGroup = document.getElementById('confirmPasswordGroup');
+const passwordInput = document.getElementById('ownerPassword');
+const confirmPasswordInput = document.getElementById('confirmPassword');
+
+let currentMode = 'login';
+
+function showMessage(message, type){
+    authMessage.textContent = message;
+    authMessage.className = 'auth-message ' + type;
+}
+
+function clearMessage(){
+    authMessage.textContent = '';
+    authMessage.className = 'auth-message';
+}
+
+function setMode(mode){
+    currentMode = mode;
+    clearMessage();
+
+    authForm.reset();
+    authForm.style.display = 'block';
+    authTabs.style.display = 'grid';
+    authLinks.style.display = 'block';
+    confirmPasswordGroup.style.display = mode === 'signup' ? 'block' : 'none';
+
+    document.getElementById('loginTab').classList.toggle('active', mode === 'login');
+    document.getElementById('signupTab').classList.toggle('active', mode === 'signup');
+
+    if(mode === 'signup'){
+        authHeading.textContent = 'Create Owner Account';
+        authDescription.textContent = 'Register with your email address to establish your owner portal account.';
+        authSubmit.textContent = 'Create Account';
+        passwordInput.autocomplete = 'new-password';
+    }else{
+        authHeading.textContent = 'Owner Login';
+        authDescription.textContent = 'Sign in to access your Teske Realty Group owner account.';
+        authSubmit.textContent = 'Log In';
+        passwordInput.autocomplete = 'current-password';
+    }
+}
+
+document.getElementById('loginTab').addEventListener('click', () => setMode('login'));
+document.getElementById('signupTab').addEventListener('click', () => setMode('signup'));
+
+function showAuthenticatedUser(user){
+    authForms.style.display = 'none';
+    authenticatedPanel.style.display = 'block';
+    authMessage.className = 'auth-message';
+    authMessage.textContent = '';
+    document.getElementById('signedInEmail').textContent = user.email || '';
+}
+
+function showSignedOut(){
+    authForms.style.display = 'block';
+    authenticatedPanel.style.display = 'none';
+    setMode('login');
+}
+
+authForm.addEventListener('submit', async event => {
+    event.preventDefault();
+    clearMessage();
+
+    const email = document.getElementById('ownerEmail').value.trim();
+    const password = passwordInput.value;
+
+    authSubmit.disabled = true;
+
+    try{
+        if(currentMode === 'signup'){
+            const confirmPassword = confirmPasswordInput.value;
+
+            if(password !== confirmPassword){
+                showMessage('Your passwords do not match. Please try again.', 'error');
+                return;
+            }
+
+            if(password.length < 6){
+                showMessage('Your password must contain at least 6 characters.', 'error');
+                return;
+            }
+
+            const {data, error} = await supabaseClient.auth.signUp({
+                email: email,
+                password: password,
+                options: {
+                    emailRedirectTo: window.location.origin + window.location.pathname
+                }
+            });
+
+            if(error) throw error;
+
+            if(data.session && data.user){
+                showAuthenticatedUser(data.user);
+                showMessage('Your account has been created. Owner access is pending verification and approval.', 'success');
+            }else{
+                showMessage('Registration received. Please check your email and click the confirmation link to activate your account. After confirming, return here and log in. Owner access will require verification and approval.', 'success');
+                authForm.reset();
+            }
+
+        }else{
+            const {data, error} = await supabaseClient.auth.signInWithPassword({
+                email: email,
+                password: password
+            });
+
+            if(error) throw error;
+
+            if(data.user){
+                showAuthenticatedUser(data.user);
+                showMessage('You are signed in. Your owner access remains subject to account verification and approval.', 'success');
+            }
+        }
+
+    }catch(error){
+        showMessage(error.message || 'Something went wrong. Please try again.', 'error');
+    }finally{
+        authSubmit.disabled = false;
+    }
+});
+
+document.getElementById('forgotPassword').addEventListener('click', async () => {
+    clearMessage();
+
+    const email = document.getElementById('ownerEmail').value.trim();
+
+    if(!email){
+        showMessage('Enter your email address above first, then select Forgot password.', 'error');
+        return;
+    }
+
+    try{
+        const {error} = await supabaseClient.auth.resetPasswordForEmail(email, {
+            redirectTo: window.location.origin + window.location.pathname
+        });
+
+        if(error) throw error;
+
+        showMessage('If an account exists for that email address, a password reset link will be sent. Please check your inbox.', 'success');
+
+    }catch(error){
+        showMessage(error.message || 'Unable to send the password reset email. Please try again.', 'error');
+    }
+});
+
+document.getElementById('signOutButton').addEventListener('click', async () => {
+    const {error} = await supabaseClient.auth.signOut();
+
+    if(error){
+        showMessage(error.message || 'Unable to sign out. Please try again.', 'error');
+        return;
+    }
+
+    showSignedOut();
+    showMessage('You have been signed out.', 'success');
+});
+
+// Restore an existing login when the owner returns to the page.
+async function initializeAuth(){
+    const {data, error} = await supabaseClient.auth.getSession();
+
+    if(error){
+        showMessage('Unable to check your login session. Please refresh the page.', 'error');
+        return;
+    }
+
+    if(data.session && data.session.user){
+        showAuthenticatedUser(data.session.user);
+    }
+}
+
+supabaseClient.auth.onAuthStateChange((event, session) => {
+    if(session && session.user){
+        showAuthenticatedUser(session.user);
+    }else if(event === 'SIGNED_OUT'){
+        showSignedOut();
+    }
+});
+
+initializeAuth();
 </script>
 
 </body>
 </html>
+```
